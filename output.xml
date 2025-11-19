@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-11-19T14:44:31.971561" rpa="false" schemaversion="5">
+<suite id="s1" name="RobotFramework-1" source="C:\Users\manojna.nanduri\PycharmProjects\RobotFramework-1">
+<suite id="s1-s1" name="Automation Exercise" source="C:\Users\manojna.nanduri\PycharmProjects\RobotFramework-1\Automation Exercise">
+<suite id="s1-s1-s1" name="Tests" source="C:\Users\manojna.nanduri\PycharmProjects\RobotFramework-1\Automation Exercise\tests">
+<suite id="s1-s1-s1-s1" name="Automation Exercise Tests" source="C:\Users\manojna.nanduri\PycharmProjects\RobotFramework-1\Automation Exercise\tests\automation_exercise_tests.robot">
+<kw name="Suite Initialization" type="SETUP">
+<kw name="Set Screenshot Directory" owner="SeleniumLibrary">
+<arg>${EXECDIR}/screenshots</arg>
+<doc>Sets the directory for captured screenshots.</doc>
+<status status="PASS" start="2025-11-19T14:44:32.209363" elapsed="0.000333"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:32.208948" elapsed="0.000819"/>
+</kw>
+<test id="s1-s1-s1-s1-t1" name="Open Website Successfully" line="23">
+<kw name="Open Browser Session" owner="common" type="SETUP">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:32.210492" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2025-11-19T14:44:32.210404" elapsed="1.435314"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-19T14:44:33.645938" elapsed="0.033916"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:32.210234" elapsed="1.469772"/>
+</kw>
+<kw name="Open Home Page" owner="home_page">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:33.681862" level="INFO">Opening url 'https://automationexercise.com/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T14:44:33.681646" elapsed="9.970756"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Automation Exercise</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-19T14:44:43.653157" elapsed="0.033705"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:33.681044" elapsed="10.005940"/>
+</kw>
+<kw name="Verify Home Page Loaded" owner="home_page">
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:43.698310" level="INFO">${title} = Automation Exercise</msg>
+<var>${title}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2025-11-19T14:44:43.688541" elapsed="0.009881"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${title}</arg>
+<arg>Automation Exercise</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-19T14:44:43.698807" elapsed="0.000572"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:43.688228" elapsed="0.011344"/>
+</kw>
+<kw name="Test Cleanup" owner="common" type="TEARDOWN">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:43.890064" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/selenium-screenshot-33.png"&gt;&lt;img src="screenshots/selenium-screenshot-33.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-11-19T14:44:43.701086" elapsed="0.189181"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-19T14:44:43.890578" elapsed="2.276656"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:43.700723" elapsed="2.466714"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:32.209809" elapsed="13.958676"/>
+</test>
+<test id="s1-s1-s1-s1-t2" name="Valid Login Test" line="27">
+<kw name="Open Browser Session" owner="common" type="SETUP">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:46.171794" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2025-11-19T14:44:46.171671" elapsed="1.350267"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-19T14:44:47.522084" elapsed="0.045653"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:46.171412" elapsed="1.396480"/>
+</kw>
+<kw name="Open Home Page" owner="home_page">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:47.569936" level="INFO">Opening url 'https://automationexercise.com/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T14:44:47.569390" elapsed="8.103459"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Automation Exercise</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-19T14:44:55.673179" elapsed="0.016503"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:47.568676" elapsed="8.121122"/>
+</kw>
+<kw name="Verify Home Page Loaded" owner="home_page">
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:55.699151" level="INFO">${title} = Automation Exercise</msg>
+<var>${title}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2025-11-19T14:44:55.691457" elapsed="0.007791"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${title}</arg>
+<arg>Automation Exercise</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-19T14:44:55.699611" elapsed="0.000500"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:55.690700" elapsed="0.009589"/>
+</kw>
+<kw name="Click Signup Login" owner="home_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:55.703073" level="INFO">Clicking element 'xpath=//a[@href="/login"]'.</msg>
+<arg>xpath=//a[@href="/login"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T14:44:55.702517" elapsed="2.280952"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:55.702002" elapsed="2.281705"/>
+</kw>
+<kw name="Verify Login Page Visible" owner="login_page">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login to your account</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-19T14:44:57.984942" elapsed="0.012099"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:57.984623" elapsed="0.012528"/>
+</kw>
+<kw name="Login With Valid Credentials" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:57.999199" level="INFO">Typing text 'testuser9793@mailinator.com' into text field 'xpath=//input[@data-qa="login-email"]'.</msg>
+<arg>xpath=//input[@data-qa="login-email"]</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T14:44:57.998726" elapsed="0.110427"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:58.109619" level="INFO">Typing password into text field 'xpath=//input[@data-qa="login-password"]'.</msg>
+<msg time="2025-11-19T14:44:58.142374" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>xpath=//input[@data-qa="login-password"]</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T14:44:58.109367" elapsed="0.128064"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:58.238433" level="INFO">Clicking element 'xpath=//button[@data-qa="login-button"]'.</msg>
+<arg>xpath=//button[@data-qa="login-button"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T14:44:58.237836" elapsed="0.103756"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:57.998202" elapsed="0.343555"/>
+</kw>
+<kw name="Verify Logged In As User" owner="login_page">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:44:59.351516" level="INFO">Current page contains text 'Logged in as TestUser9793'.</msg>
+<arg>Logged in as ${USERNAME}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-11-19T14:44:58.343190" elapsed="1.008591"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:58.342486" elapsed="1.009580"/>
+</kw>
+<kw name="Test Cleanup" owner="common" type="TEARDOWN">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:02.958477" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/selenium-screenshot-34.png"&gt;&lt;img src="screenshots/selenium-screenshot-34.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-11-19T14:44:59.353822" elapsed="3.605020"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-19T14:45:02.959297" elapsed="2.304705"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:59.353498" elapsed="5.910618"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:44:46.170812" elapsed="19.093561"/>
+</test>
+<test id="s1-s1-s1-s1-t3" name="Delete User Account" line="35">
+<kw name="Open Browser Session" owner="common" type="SETUP">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:05.266631" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2025-11-19T14:45:05.266464" elapsed="1.433166"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-19T14:45:06.699797" elapsed="0.038436"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:05.266104" elapsed="1.472266"/>
+</kw>
+<kw name="Open Home Page" owner="home_page">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:06.740661" level="INFO">Opening url 'https://automationexercise.com/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T14:45:06.740449" elapsed="8.843717"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Automation Exercise</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-19T14:45:15.584620" elapsed="0.018126"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:06.740076" elapsed="8.862938"/>
+</kw>
+<kw name="Verify Home Page Loaded" owner="home_page">
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:15.612338" level="INFO">${title} = Automation Exercise</msg>
+<var>${title}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2025-11-19T14:45:15.604391" elapsed="0.008041"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${title}</arg>
+<arg>Automation Exercise</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-19T14:45:15.612761" elapsed="0.000384"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:15.604088" elapsed="0.009210"/>
+</kw>
+<kw name="Click Signup Login" owner="home_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:15.614639" level="INFO">Clicking element 'xpath=//a[@href="/login"]'.</msg>
+<arg>xpath=//a[@href="/login"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T14:45:15.614448" elapsed="1.838769"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:15.614151" elapsed="1.839407"/>
+</kw>
+<kw name="Verify Login Page Visible" owner="login_page">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login to your account</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-19T14:45:17.456765" elapsed="0.015633"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:17.456046" elapsed="0.016529"/>
+</kw>
+<kw name="Login With Valid Credentials" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:17.475008" level="INFO">Typing text 'testuser9793@mailinator.com' into text field 'xpath=//input[@data-qa="login-email"]'.</msg>
+<arg>xpath=//input[@data-qa="login-email"]</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T14:45:17.474693" elapsed="0.130478"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:17.606211" level="INFO">Typing password into text field 'xpath=//input[@data-qa="login-password"]'.</msg>
+<msg time="2025-11-19T14:45:17.636352" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>xpath=//input[@data-qa="login-password"]</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T14:45:17.605782" elapsed="0.139059"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:17.745370" level="INFO">Clicking element 'xpath=//button[@data-qa="login-button"]'.</msg>
+<arg>xpath=//button[@data-qa="login-button"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T14:45:17.745091" elapsed="0.085326"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:17.474253" elapsed="0.356303"/>
+</kw>
+<kw name="Verify Logged In As User" owner="login_page">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:22.977357" level="INFO">Current page contains text 'Logged in as TestUser9793'.</msg>
+<arg>Logged in as ${USERNAME}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-11-19T14:45:17.831406" elapsed="5.146269"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:17.831126" elapsed="5.146860"/>
+</kw>
+<kw name="Click Delete Account" owner="account_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:22.979595" level="INFO">Clicking element 'xpath=//a[@href="/delete_account"]'.</msg>
+<arg>xpath=//a[@href="/delete_account"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T14:45:22.979429" elapsed="1.635250"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:22.979144" elapsed="1.635785"/>
+</kw>
+<kw name="Verify Account Deleted" owner="account_page">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Account Deleted!</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-19T14:45:24.618253" elapsed="0.016780"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:24.617481" elapsed="0.017763"/>
+</kw>
+<kw name="Click Continue" owner="account_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:24.637035" level="INFO">Clicking element 'xpath=//a[contains(text(),'Continue')]'.</msg>
+<arg>xpath=//a[contains(text(),'Continue')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T14:45:24.636869" elapsed="3.173696"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:24.636605" elapsed="3.174219"/>
+</kw>
+<kw name="Test Cleanup" owner="common" type="TEARDOWN">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-11-19T14:45:28.019436" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/selenium-screenshot-35.png"&gt;&lt;img src="screenshots/selenium-screenshot-35.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-11-19T14:45:27.815826" elapsed="0.203743"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-19T14:45:28.019764" elapsed="2.214933"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:27.812893" elapsed="2.422025"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:05.265408" elapsed="24.970754"/>
+</test>
+<kw name="Close Browser Session" owner="common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-19T14:45:30.241096" elapsed="0.000236"/>
+</kw>
+<status status="PASS" start="2025-11-19T14:45:30.240699" elapsed="0.000792"/>
+</kw>
+<doc>Test suite for Automation Exercise website</doc>
+<status status="PASS" start="2025-11-19T14:44:31.997683" elapsed="58.243871"/>
+</suite>
+<status status="PASS" start="2025-11-19T14:44:31.995764" elapsed="58.249285"/>
+</suite>
+<status status="PASS" start="2025-11-19T14:44:31.994141" elapsed="58.252967"/>
+</suite>
+<status status="PASS" start="2025-11-19T14:44:31.973337" elapsed="58.275970"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="RobotFramework-1" id="s1" pass="3" fail="0" skip="0">RobotFramework-1</stat>
+<stat name="Automation Exercise" id="s1-s1" pass="3" fail="0" skip="0">RobotFramework-1.Automation Exercise</stat>
+<stat name="Tests" id="s1-s1-s1" pass="3" fail="0" skip="0">RobotFramework-1.Automation Exercise.Tests</stat>
+<stat name="Automation Exercise Tests" id="s1-s1-s1-s1" pass="3" fail="0" skip="0">RobotFramework-1.Automation Exercise.Tests.Automation Exercise Tests</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
