@@ -7,6 +7,7 @@ Resource    ../resources/home_page.robot
 Resource    ../resources/login_page.robot
 Resource    ../resources/account_page.robot
 Resource    ../variables/user_variables.robot
+#Resource    ../../keywords.resource
 
 Suite Setup       Suite Initialization
 Suite Teardown    Close Browser Session

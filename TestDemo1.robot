@@ -1,15 +1,15 @@
 *** Settings ***
 Documentation     Test suite for Automation Exercise website
 Library    SeleniumLibrary
-
-*** Variables ***
-${url}         https://automationexercise.com/
-${email}       testuser9793@mailinator.com
-${password}    Password@123
-${username}    TestUser9793
+Resource          keywords.resource
+#*** Variables ***
+#${url}         https://automationexercise.com/
+#${email}       testuser9793@mailinator.com
+#${password}    Password@123
+#${username}    TestUser9793
 *** Test Cases ***
 Open Chrome And Navigate To AutomationExercise
-    Create Webdriver    Chrome
+    Create Webdriver    ${Browser}
     Go To    ${url}
     Maximize Browser Window
     Wait Until Page Contains    Automation Exercise

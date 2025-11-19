@@ -3,7 +3,7 @@ Library    SeleniumLibrary
 
 *** Keywords ***
 Open Browser Session
-    Create Webdriver    Chrome
+    Create Webdriver    ${Browser}
     Maximize Browser Window
 
 Close Browser Session
