@@ -1,89 +1,222 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-11-19T16:57:30.896912" rpa="false" schemaversion="5">
+<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-12-11T13:06:49.849407" rpa="false" schemaversion="5">
 <suite id="s1" name="RobotFramework-1" source="C:\Users\manojna.nanduri\PycharmProjects\RobotFramework-1">
 <suite id="s1-s1" name="Automation Exercise" source="C:\Users\manojna.nanduri\PycharmProjects\RobotFramework-1\Automation Exercise">
 <suite id="s1-s1-s1" name="Tests" source="C:\Users\manojna.nanduri\PycharmProjects\RobotFramework-1\Automation Exercise\tests">
-<suite id="s1-s1-s1-s1" name="Automation Exercise Tests" source="C:\Users\manojna.nanduri\PycharmProjects\RobotFramework-1\Automation Exercise\tests\automation_exercise_tests.robot">
-<kw name="Suite Initialization" type="SETUP">
+<suite id="s1-s1-s1-s1" name="RegisterUser" source="C:\Users\manojna.nanduri\PycharmProjects\RobotFramework-1\Automation Exercise\tests\RegisterUser.robot">
+<kw name="Suite Initialization" owner="configuration" type="SETUP">
 <kw name="Set Screenshot Directory" owner="SeleniumLibrary">
 <arg>${EXECDIR}/screenshots</arg>
 <doc>Sets the directory for captured screenshots.</doc>
-<status status="PASS" start="2025-11-19T16:57:31.085074" elapsed="0.000470"/>
+<status status="PASS" start="2025-12-11T13:06:50.061486" elapsed="0.000320"/>
 </kw>
-<status status="PASS" start="2025-11-19T16:57:31.084503" elapsed="0.001152"/>
+<status status="PASS" start="2025-12-11T13:06:50.060977" elapsed="0.000915"/>
 </kw>
-<test id="s1-s1-s1-s1-t1" name="Open Website Successfully" line="24">
-<kw name="Open Browser Session" owner="common" type="SETUP">
+<test id="s1-s1-s1-s1-t1" name="Register User" line="40">
+<kw name="Open Browser Session" owner="configuration" type="SETUP">
 <kw name="Create Webdriver" owner="SeleniumLibrary">
-<msg time="2025-11-19T16:57:31.086621" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<msg time="2025-12-11T13:06:50.062877" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
 <arg>${Browser}</arg>
 <doc>Creates an instance of Selenium WebDriver.</doc>
-<status status="PASS" start="2025-11-19T16:57:31.086508" elapsed="1.295732"/>
+<status status="PASS" start="2025-12-11T13:06:50.062760" elapsed="1.438172"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2025-11-19T16:57:32.382729" elapsed="0.059057"/>
+<status status="PASS" start="2025-12-11T13:06:51.501343" elapsed="0.048605"/>
 </kw>
-<status status="PASS" start="2025-11-19T16:57:31.086311" elapsed="1.355716"/>
+<status status="PASS" start="2025-12-11T13:06:50.062566" elapsed="1.487539"/>
 </kw>
-<kw name="Open Home Page" owner="home_page">
+<kw name="Launch the Automation Exercise WebApp" owner="home_page">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-11-19T16:57:32.444578" level="INFO">Opening url 'https://automationexercise.com/'</msg>
+<msg time="2025-12-11T13:06:51.552582" level="INFO">Opening url 'https://automationexercise.com/'</msg>
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-11-19T16:57:32.444288" elapsed="8.035086"/>
+<status status="PASS" start="2025-12-11T13:06:51.552248" elapsed="7.750982"/>
 </kw>
 <kw name="Wait Until Page Contains" owner="SeleniumLibrary">
 <arg>Automation Exercise</arg>
 <doc>Waits until ``text`` appears on the current page.</doc>
-<status status="PASS" start="2025-11-19T16:57:40.479898" elapsed="0.030574"/>
+<status status="PASS" start="2025-12-11T13:06:59.303496" elapsed="0.017493"/>
 </kw>
-<status status="PASS" start="2025-11-19T16:57:32.443714" elapsed="8.067012"/>
+<status status="PASS" start="2025-12-11T13:06:51.551732" elapsed="7.769610"/>
 </kw>
 <kw name="Verify Home Page Loaded" owner="home_page">
 <kw name="Get Title" owner="SeleniumLibrary">
-<msg time="2025-11-19T16:57:40.519738" level="INFO">${title} = Automation Exercise</msg>
+<msg time="2025-12-11T13:06:59.336211" level="INFO">${title} = Automation Exercise</msg>
 <var>${title}</var>
 <doc>Returns the title of the current page.</doc>
-<status status="PASS" start="2025-11-19T16:57:40.512071" elapsed="0.007718"/>
+<status status="PASS" start="2025-12-11T13:06:59.324513" elapsed="0.011754"/>
 </kw>
 <kw name="Should Be Equal As Strings" owner="BuiltIn">
 <arg>${title}</arg>
 <arg>Automation Exercise</arg>
 <doc>Fails if objects are unequal after converting them to strings.</doc>
-<status status="PASS" start="2025-11-19T16:57:40.520040" elapsed="0.000427"/>
+<status status="PASS" start="2025-12-11T13:06:59.336447" elapsed="0.000260"/>
 </kw>
-<status status="PASS" start="2025-11-19T16:57:40.511796" elapsed="0.008831"/>
+<status status="PASS" start="2025-12-11T13:06:59.322963" elapsed="0.013834"/>
 </kw>
-<kw name="Test Cleanup" owner="common" type="TEARDOWN">
+<kw name="Click Signup or Login" owner="home_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:06:59.338585" level="INFO">Clicking element 'xpath=//a[@href="/login"]'.</msg>
+<arg>xpath=//a[@href="/login"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-11T13:06:59.338061" elapsed="1.965783"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:06:59.337778" elapsed="1.966436"/>
+</kw>
+<kw name="Verify Signup Page Visible" owner="login_signup_page">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>New User Signup!</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-12-11T13:07:01.307725" elapsed="0.027290"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:07:01.306797" elapsed="0.028467"/>
+</kw>
+<kw name="Fill the New User Signup! form and submit" owner="login_signup_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:01.337666" level="INFO">Typing text 'Testuser9792' into text field 'xpath=//input[@data-qa="signup-name"]'.</msg>
+<arg>xpath=//input[@data-qa="signup-name"]</arg>
+<arg>${name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-11T13:07:01.337174" elapsed="0.224064"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:01.562305" level="INFO">Typing password into text field 'xpath=//input[@data-qa="signup-email"]'.</msg>
+<msg time="2025-12-11T13:07:01.619831" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>xpath=//input[@data-qa="signup-email"]</arg>
+<arg>${register_email}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-11T13:07:01.561693" elapsed="0.203362"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:01.765493" level="INFO">Clicking element 'xpath=//button[@data-qa="signup-button"]'.</msg>
+<arg>xpath=//button[@data-qa="signup-button"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-11T13:07:01.765271" elapsed="1.470061"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:07:01.336566" elapsed="1.899047"/>
+</kw>
+<kw name="Verify signup page is loaded" owner="signup_page">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:03.247384" level="INFO">Page title is 'Automation Exercise - Signup'.</msg>
+<arg>Automation Exercise - Signup</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.238101" elapsed="0.009498"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:03.282990" level="INFO">Current page contains text 'Enter Account Information'.</msg>
+<arg>Enter Account Information</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.247942" elapsed="0.035376"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:07:03.237326" elapsed="0.046319"/>
+</kw>
+<kw name="Fill the required details in Account Information Form" owner="signup_page">
+<kw name="Select Radio Button" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:03.286375" level="INFO">Selecting 'Mr' from radio button 'title'.</msg>
+<arg>title</arg>
+<arg>Mr</arg>
+<doc>Sets the radio button group ``group_name`` to ``value``.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.285928" elapsed="0.168621"/>
+</kw>
+<kw name="Get Value" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:03.481714" level="INFO">${signup_name} = Testuser9792</msg>
+<var>${signup_name}</var>
+<arg>id=name</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.454853" elapsed="0.026960"/>
+</kw>
+<kw name="Get Value" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:03.509813" level="INFO">${signup_email} = testuser9792@mailinator.com</msg>
+<var>${signup_email}</var>
+<arg>id=email</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.482149" elapsed="0.027763"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${name}</arg>
+<arg>${signup_name}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.510261" elapsed="0.000514"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${register_email}</arg>
+<arg>${signup_email}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.511022" elapsed="0.000374"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:03.512603" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2025-12-11T13:07:03.595608" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.511638" elapsed="0.171310"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:03.683347" level="INFO">Selecting options from selection list 'id=days' by label Day.</msg>
+<arg>id=days</arg>
+<arg>Day</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.683155" elapsed="0.117144"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:03.801116" level="INFO">Selecting options from selection list 'id=months' by label Month.</msg>
+<arg>id=months</arg>
+<arg>Month</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.800639" elapsed="0.088379"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:03.889662" level="INFO">Selecting options from selection list 'id=years' by label Year.</msg>
+<arg>id=years</arg>
+<arg>Year</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.889329" elapsed="0.102778"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:03.992714" level="INFO">Selecting checkbox 'id=newsletter'.</msg>
+<arg>id=newsletter</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-11T13:07:03.992406" elapsed="0.135877"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:07:04.128679" level="INFO">Selecting checkbox 'id=optin'.</msg>
+<arg>id=optin</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-11T13:07:04.128487" elapsed="0.087605"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:07:03.285069" elapsed="0.931141"/>
+</kw>
+<kw name="Test Cleanup" owner="configuration" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2025-11-19T16:57:40.712208" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/selenium-screenshot-36.png"&gt;&lt;img src="screenshots/selenium-screenshot-36.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-12-11T13:07:04.353676" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/selenium-screenshot-58.png"&gt;&lt;img src="screenshots/selenium-screenshot-58.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2025-11-19T16:57:40.522100" elapsed="0.190322"/>
+<status status="PASS" start="2025-12-11T13:07:04.217671" elapsed="0.136134"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2025-11-19T16:57:40.712704" elapsed="2.236585"/>
+<status status="PASS" start="2025-12-11T13:07:04.353987" elapsed="2.244676"/>
 </kw>
-<status status="PASS" start="2025-11-19T16:57:40.521780" elapsed="2.427771"/>
+<status status="PASS" start="2025-12-11T13:07:04.217339" elapsed="2.381417"/>
 </kw>
-<status status="PASS" start="2025-11-19T16:57:31.085710" elapsed="11.864567"/>
+<status status="PASS" start="2025-12-11T13:06:50.061942" elapsed="16.537902"/>
 </test>
-<kw name="Close Browser Session" owner="common" type="TEARDOWN">
+<kw name="Close Browser Session" owner="configuration" type="TEARDOWN">
 <kw name="Close All Browsers" owner="SeleniumLibrary">
 <doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-11-19T16:57:42.952524" elapsed="0.000224"/>
+<status status="PASS" start="2025-12-11T13:07:06.602821" elapsed="0.000279"/>
 </kw>
-<status status="PASS" start="2025-11-19T16:57:42.952142" elapsed="0.000753"/>
+<status status="PASS" start="2025-12-11T13:07:06.602429" elapsed="0.000833"/>
 </kw>
 <doc>Test suite for Automation Exercise website</doc>
-<status status="PASS" start="2025-11-19T16:57:30.923348" elapsed="12.029611"/>
+<status status="PASS" start="2025-12-11T13:06:49.877382" elapsed="16.725955"/>
 </suite>
-<status status="PASS" start="2025-11-19T16:57:30.922160" elapsed="12.033385"/>
+<status status="PASS" start="2025-12-11T13:06:49.876157" elapsed="16.730691"/>
 </suite>
-<status status="PASS" start="2025-11-19T16:57:30.920710" elapsed="12.036297"/>
+<status status="PASS" start="2025-12-11T13:06:49.874003" elapsed="16.736511"/>
 </suite>
-<status status="PASS" start="2025-11-19T16:57:30.898568" elapsed="12.059903"/>
+<status status="PASS" start="2025-12-11T13:06:49.852504" elapsed="16.759791"/>
 </suite>
 <statistics>
 <total>
@@ -95,7 +228,7 @@
 <stat name="RobotFramework-1" id="s1" pass="1" fail="0" skip="0">RobotFramework-1</stat>
 <stat name="Automation Exercise" id="s1-s1" pass="1" fail="0" skip="0">RobotFramework-1.Automation Exercise</stat>
 <stat name="Tests" id="s1-s1-s1" pass="1" fail="0" skip="0">RobotFramework-1.Automation Exercise.Tests</stat>
-<stat name="Automation Exercise Tests" id="s1-s1-s1-s1" pass="1" fail="0" skip="0">RobotFramework-1.Automation Exercise.Tests.Automation Exercise Tests</stat>
+<stat name="RegisterUser" id="s1-s1-s1-s1" pass="1" fail="0" skip="0">RobotFramework-1.Automation Exercise.Tests.RegisterUser</stat>
 </suite>
 </statistics>
 <errors>
